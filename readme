@@ -1,0 +1,109 @@
+# Instituto Mais Guarulhos
+
+Site institucional desenvolvido para o **Instituto Mais Guarulhos**, uma organização sem fins lucrativos dedicada à qualificação profissional, inclusão social e transformação de vidas através da educação.
+
+## Sobre o Projeto
+
+O site foi criado para apresentar:
+
+* A história do Instituto
+* Cursos profissionalizantes
+* Equipe de voluntários
+* Informações de transparência
+* Contatos e redes sociais
+* Localização da instituição
+
+O projeto possui design responsivo, funcionando em computadores, tablets e celulares.
+
+---
+
+## Tecnologias Utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+* Google Maps Embed
+* Responsividade com Media Queries
+
+---
+
+## Funcionalidades
+
+✅ Menu responsivo para mobile
+✅ Carrossel de cursos
+✅ Sessão de voluntários
+✅ Área de transparência
+✅ Integração com WhatsApp
+✅ Integração com Instagram e Facebook
+✅ Mapa incorporado do Google Maps
+✅ Layout moderno e adaptável
+
+---
+
+## Estrutura do Projeto
+
+```bash
+📁 projeto
+ ├── index.html
+ ├── style.css
+ ├── script.js
+ ├── 📁 img
+```
+
+---
+
+## Como Executar o Projeto
+
+1. Clone este repositório:
+
+```bash
+git clone https://github.com/jums-dev/Site-da-ong-mais-Guarulhos.git
+```
+
+2. Abra a pasta do projeto
+
+3. Execute o arquivo `index.html`
+
+Ou utilize a extensão **Live Server** no VS Code.
+
+---
+
+## Responsividade
+
+O projeto foi desenvolvido com foco em responsividade:
+
+* Desktop
+* Notebook
+* Tablet
+* Smartphones
+
+---
+
+## Objetivo Social
+
+O Instituto Mais Guarulhos busca promover:
+
+* Capacitação profissional
+* Inclusão social
+* Empoderamento feminino
+* Desenvolvimento comunitário
+* Oportunidades educacionais gratuitas
+
+---
+
+## Contato
+
+📧 [maisgru.instituto@gmail.com](mailto:maisgru.instituto@gmail.com)
+
+📱 WhatsApp: (11) 95690-2534
+
+📸 Instagram:
+@institutomaisguarulhos
+
+📍 Guarulhos - SP
+
+---
+
+## Desenvolvido por
+
+Projeto desenvolvido para fins institucionais e acadêmicos.
